@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import "./styles.css";
 
 const githubUrl = "https://github.com/Harshpith/-Tailor-Management";
@@ -240,6 +241,7 @@ export default function App() {
       <footer className="site-footer">
         <div className="container footer-inner"><span>© {new Date().getFullYear()} Harsh Pithadiya</span><span>Designed with intention. Built with code.</span><a href="#home">Back to top ↑</a></div>
       </footer>
+      <SpeedInsights />
     </>
   );
 }
